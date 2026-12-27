@@ -1,0 +1,28 @@
+name: session_guard
+description: >-
+  Inactivity timeout for banking-style Flutter apps. Shows a countdown warning,
+  locks in place, and brings users back to the same screen after re-login.
+version: 0.1.0
+repository: https://github.com/Zunairshaikh19/session_guard
+issue_tracker: https://github.com/Zunairshaikh19/session_guard/issues
+topics:
+  - session
+  - security
+  - inactivity
+  - timeout
+  - fintech
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.32.0"
+
+dependencies:
+  clock: ^1.1.1
+  flutter:
+    sdk: flutter
+  meta: ^1.16.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
